@@ -11,7 +11,7 @@ class Solution:
         while current :
             current = current.next
             length+=1
-        # print(length)   
+        print(length)   
 
         if length == 1:
             return None
@@ -20,8 +20,10 @@ class Solution:
         currentPosition = 1
         current = head
         if position == 0:
-            return head.next
-        while current is not None:
+            head = current.next
+            current = head
+            return head
+        while current :
             if currentPosition == position :
                 break
             else:    
