@@ -27,7 +27,7 @@ class Solution:
             else:    
                 current = current.next
                 currentPosition +=1 
-        if  current.next.next is not None:        
+        if  current.next.next :        
             current.next=current.next.next 
         else:
             current.next = None           
