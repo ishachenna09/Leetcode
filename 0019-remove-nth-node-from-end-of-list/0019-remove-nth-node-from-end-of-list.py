@@ -20,9 +20,7 @@ class Solution:
         currentPosition = 1
         current = head
         if position == 0:
-            head = current.next
-            current = head
-            return head
+            return head.next
         while current :
             if currentPosition == position :
                 break
