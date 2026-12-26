@@ -6,5 +6,5 @@ class Solution:
                 res.add(i)
             else:
                 res.remove(i)    
-        return sorted(list(res))
+        return sorted(res)
         
