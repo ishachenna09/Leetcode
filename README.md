@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/ishachenna09/Leetcode/tree/master/0283-move-zeroes) |
 | [0643-maximum-average-subarray-i](https://github.com/ishachenna09/Leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0977-squares-of-a-sorted-array](https://github.com/ishachenna09/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ishachenna09/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/ishachenna09/Leetcode/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [3842-toggle-light-bulbs](https://github.com/ishachenna09/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/ishachenna09/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/ishachenna09/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/ishachenna09/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/ishachenna09/Leetcode/tree/master/0268-missing-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ishachenna09/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/ishachenna09/Leetcode/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [3842-toggle-light-bulbs](https://github.com/ishachenna09/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Math
@@ -65,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/ishachenna09/Leetcode/tree/master/0169-majority-element) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ishachenna09/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -122,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/ishachenna09/Leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/ishachenna09/Leetcode/tree/master/0344-reverse-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/ishachenna09/Leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ishachenna09/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/ishachenna09/Leetcode/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [3894-traffic-signal-color](https://github.com/ishachenna09/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Matrix
