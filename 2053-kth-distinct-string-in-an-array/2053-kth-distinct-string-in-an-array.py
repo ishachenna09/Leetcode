@@ -5,14 +5,15 @@ class Solution:
             mapping[i] = mapping.get(i,0)+1
         print(mapping)    
         
-        dist = []
-        for strs,val in mapping.items():
-            if val==1:
-                dist.append(strs)
-        print(dist)   
-        if len(dist) <k:
+        # dist = []
+        for word, count in list(mapping.items()):
+            if count !=1:
+                del mapping[word]
+      
+        print(mapping)   
+        if len(mapping) <k:
             return ""
         else:
-            return dist[k-1]          
+            return  list(mapping)[k-1]        
 
                         
