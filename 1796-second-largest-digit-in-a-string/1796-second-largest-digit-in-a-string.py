@@ -7,10 +7,10 @@ class Solution:
         for i in s:
             if i.isdigit():
                 num=int(i)
-                if num > first and num>second:
+                if num > first :
                     second=first
                     first = num                    
-                elif num>second and num<first:
+                elif second<num <first:
                     second = num
                 else:
                     pass     
